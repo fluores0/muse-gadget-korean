@@ -6,6 +6,8 @@ Upstream, the screen fonts cover Latin, Chinese and Japanese only, so Korean
 replies render blank. These changes add a Noto Sans KR subset font and make it
 the caption font.
 
+Korean version: [README-ko.md](README-ko.md).
+
 Verified on real hardware (Waveshare ESP32-S3-Touch-AMOLED-1.8 V2, CO5300
 panel, CST816 touch): a Korean weather reply renders legibly.
 
